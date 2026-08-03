@@ -61,18 +61,24 @@ const translationMenuState = ref({
     align-items: center;
 
     .logo-container {
-        width: 30%;
-        padding: 0.5rem 0;
+        flex: 0 0 30%;
 
         .logo-image-box {
-            width: 25rem;
-            height: 100%;
+            width: 100%;
+        }
 
-            .logo {
-                width: 25rem;
-                height: 100%;
-                object-fit: contain;
-            }
+        .logo {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    @media (max-width: 400px) {
+        .logo-container {
+            flex-basis: 60%;
         }
     }
 

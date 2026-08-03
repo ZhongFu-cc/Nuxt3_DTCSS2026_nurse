@@ -439,7 +439,8 @@ onMounted(() => {
             flex-direction: column;
             justify-content: center;
             width: 100%;
-            padding: 20px;
+            margin-top: 20px;
+            // padding: 20px;
             text-align: center;
 
 
