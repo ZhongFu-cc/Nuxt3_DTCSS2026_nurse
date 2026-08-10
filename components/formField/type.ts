@@ -9,6 +9,7 @@ export enum FieldType {
   CHECKBOX = "checkbox",
   DATE = "date",
   SECTION = "section",
+  DESCRIPTION = "description",
   IMAGE = "image",
 }
 
