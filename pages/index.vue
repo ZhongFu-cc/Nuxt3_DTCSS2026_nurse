@@ -14,7 +14,7 @@
                         :rules="formRules" :validate-on-rule-change="false">
 
                         <div class="warning-text" style="text-align: center;font-size: 1.2rem;">{{ isFormLocked ?
-                            '報名時間尚未開放' : ''
+                            '此活動已報名截止，謝謝您的參與' : ''
                         }}</div>
 
                         <div class="things-to-note">
