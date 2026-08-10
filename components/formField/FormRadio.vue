@@ -6,13 +6,8 @@
           {{ opt.label }}
         </el-radio>
 
-        <el-input
-          v-if="opt.label === otherLabel && showOtherInput"
-          v-model="customText"
-          placeholder="請輸入其他內容"
-          class="other-input"
-          @input="handleCustomInput"
-        />
+        <el-input v-if="opt.label === otherLabel && showOtherInput" v-model="customText" placeholder="請輸入其他內容"
+          class="other-input" @input="handleCustomInput" />
       </div>
     </el-radio-group>
   </div>
@@ -93,9 +88,7 @@ function handleCustomInput(value: string) {
 
 .custom-radio-group__options {
   display: flex;
-  // flex-direction: column;
-  // align-items: flex-start;
-  gap: 12px;
+  gap: 1.5rem;
 }
 
 .custom-radio-group :deep(.el-radio) {
