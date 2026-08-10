@@ -145,7 +145,7 @@
                         </div>
 
                         <el-form-item>
-                            <el-button :disabled="isFormLocked" class="submit-btn" type="primary"
+                            <el-button disabled class="submit-btn" type="primary"
                                 @click="handleSubmit(registrationForm)">{{ t('submit')
                                 }}</el-button>
                         </el-form-item>
