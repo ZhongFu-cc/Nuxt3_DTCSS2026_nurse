@@ -190,7 +190,7 @@ onMounted(() => {
 
 <style lang="scss" scoped>
 .form-box {
-    width: 50%;
+    width: 70%;
     margin: 3% auto;
 
     @media screen and (max-width:800px) {

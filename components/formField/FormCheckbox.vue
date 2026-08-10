@@ -1,18 +1,17 @@
 <template>
   <div class="custom-checkbox-group">
     <el-checkbox-group :model-value="checkedValues" class="custom-checkbox-group__options" @change="handleChange">
-      <el-checkbox v-for="opt in choices" :key="opt.id" :label="opt.label">
-        {{ opt.label }}
-      </el-checkbox>
+
+      <div v-for="opt in choices" :key="opt.id" class="check-box-row">
+        <el-checkbox :label="opt.label">
+          {{ opt.label }}
+        </el-checkbox>
+
+        <el-input v-if="opt.label === otherLabel && showOtherInput" v-model="customText" placeholder="請輸入其他內容" clearable @input="handleCustomInput" />
+      </div>
     </el-checkbox-group>
 
     <div v-if="showOtherInput" class="custom-checkbox-group__other">
-      <el-input
-        v-model="customText"
-        placeholder="請輸入其他內容"
-        clearable
-        @input="handleCustomInput"
-      />
     </div>
   </div>
 </template>
@@ -93,13 +92,15 @@ function handleCustomInput(value: string) {
 <style scoped lang="scss">
 .custom-checkbox-group {
   display: flex;
-  flex-direction: column;
+  // flex-direction: column;
+
   gap: 8px;
 }
 
 .custom-checkbox-group__options {
   display: flex;
-  flex-direction: column;
+  // flex-direction: column;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -115,5 +116,15 @@ function handleCustomInput(value: string) {
 .custom-checkbox-group__other {
   margin-left: 24px;
   max-width: 280px;
+}
+
+.check-box-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.other-input {
+  width: 250px;
 }
 </style>
