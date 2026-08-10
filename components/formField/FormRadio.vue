@@ -1,5 +1,5 @@
 <template>
-  <el-radio-group v-model="model">
+  <el-radio-group v-model="model" class="custom-radio-group">
     <el-radio v-for="opt in field.options?.choices ?? []" :key="opt.id" :value="opt.label">
       {{ opt.label }}
     </el-radio>
@@ -23,3 +23,18 @@ const model = computed({
   set: v => emit('update:modelValue', v)
 })
 </script>
+
+<style scoped lang="scss">
+.custom-radio-group :deep(.el-radio) {
+  font-size: 1rem;
+}
+
+.custom-radio-group :deep(.el-radio__label) {
+  font-size: 1rem;
+}
+
+.custom-radio-group :deep(.el-radio__inner) {
+  width: 18px;
+  height: 18px;
+}
+</style>
